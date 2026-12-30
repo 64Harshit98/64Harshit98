@@ -1,6 +1,6 @@
 # Hi, I'm Harshit Singh
 
-I'm a computer engineer in Noida, India. I build web apps, and I run my own apps at home on a Raspberry Pi.
+I'm a software engineer at Tractable, based in Noida, India. Outside work, I build web apps and run my own apps at home on a Raspberry Pi.
 
 ## What I'm working on
 
